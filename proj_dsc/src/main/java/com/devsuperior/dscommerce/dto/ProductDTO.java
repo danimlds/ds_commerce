@@ -10,10 +10,6 @@ public class ProductDTO {
     private Double price;
     private String imgUrl;
 
-    public ProductDTO() {
-
-    }
-
     /*
     * Usar alguma lib que copia atributos de mesmo nome de um obj
     * para outro, por exemplo: ModelMapper
